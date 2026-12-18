@@ -404,7 +404,7 @@ else:
             st.sidebar.warning(
                 "Not started from here. Stop it with Ctrl+C in its terminal."
             )
-            personal = (ROOT / "models" / "isolation_forest_personal.joblib").exists()
+personal = (ROOT / "models" / "isolation_forest_personal.joblib").exists()
 st.sidebar.caption(
     "Baseline: " + ("PERSONAL (learned from your own traffic)" if personal
                     else "generic (2017 dataset)")
