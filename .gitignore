@@ -1,0 +1,35 @@
+
+# Python
+.venv/
+.venv-extract/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and logs
+data/netpulse.db*
+data/monitor.log
+data/trusted.json
+
+# Large datasets and captures
+data/raw/
+data/processed/
+data/captures/
+
+# Keep only required deployment models
+*.joblib
+!models/rf_nfs.joblib
+!models/isolation_forest_nfs.joblib
+!models/isolation_forest_personal.joblib
+
+# Unnecessary project files
+dashboard_before_*.py
+dashboard_redesigned.py
+project_structure.txt
+
+# Temporary files
+.DS_Store

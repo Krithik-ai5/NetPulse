@@ -1,0 +1,190 @@
+{
+ "Destination Port": {
+  "median": 80.0,
+  "scale": 390.0
+ },
+ "Flow Duration": {
+  "median": 46287.0,
+  "scale": 1249177.25
+ },
+ "Total Fwd Packets": {
+  "median": 2.0,
+  "scale": 3.0
+ },
+ "Total Backward Packets": {
+  "median": 2.0,
+  "scale": 3.0
+ },
+ "Total Length of Fwd Packets": {
+  "median": 68.0,
+  "scale": 236.0
+ },
+ "Total Length of Bwd Packets": {
+  "median": 145.0,
+  "scale": 370.0
+ },
+ "Fwd Packet Length Max": {
+  "median": 41.0,
+  "scale": 115.0
+ },
+ "Fwd Packet Length Min": {
+  "median": 6.0,
+  "scale": 40.0
+ },
+ "Fwd Packet Length Mean": {
+  "median": 38.0,
+  "scale": 46.16666793823242
+ },
+ "Fwd Packet Length Std": {
+  "median": 0.0,
+  "scale": 27.135461807250977
+ },
+ "Bwd Packet Length Max": {
+  "median": 94.0,
+  "scale": 201.0
+ },
+ "Bwd Packet Length Min": {
+  "median": 6.0,
+  "scale": 97.0
+ },
+ "Bwd Packet Length Mean": {
+  "median": 84.0,
+  "scale": 158.0
+ },
+ "Bwd Packet Length Std": {
+  "median": 0.0,
+  "scale": 9.899495124816895
+ },
+ "Flow Bytes/s": {
+  "median": 4147.27392578125,
+  "scale": 124900.16771507263
+ },
+ "Flow Packets/s": {
+  "median": 84.4969253540039,
+  "scale": 18091.95202946663
+ },
+ "Fwd Packets/s": {
+  "median": 42.77159881591797,
+  "scale": 9519.883421242237
+ },
+ "Bwd Packets/s": {
+  "median": 23.820158004760742,
+  "scale": 2164.221696563065
+ },
+ "Flow IAT Mean": {
+  "median": 16215.6669921875,
+  "scale": 189623.12760162354
+ },
+ "Flow IAT Std": {
+  "median": 441.0956115722656,
+  "scale": 168403.0234375
+ },
+ "Flow IAT Max": {
+  "median": 32068.0,
+  "scale": 952274.75
+ },
+ "Flow IAT Min": {
+  "median": 4.0,
+  "scale": 86.0
+ },
+ "Fwd IAT Mean": {
+  "median": 4.0,
+  "scale": 75120.755859375
+ },
+ "Fwd IAT Std": {
+  "median": 0.0,
+  "scale": 32688.001953125
+ },
+ "Fwd IAT Max": {
+  "median": 4.0,
+  "scale": 222528.0
+ },
+ "Fwd IAT Min": {
+  "median": 3.0,
+  "scale": 49.0
+ },
+ "Bwd IAT Mean": {
+  "median": 3.0,
+  "scale": 15567.58642578125
+ },
+ "Bwd IAT Std": {
+  "median": 0.0,
+  "scale": 9609.42578125
+ },
+ "Bwd IAT Max": {
+  "median": 3.0,
+  "scale": 51393.75
+ },
+ "Bwd IAT Min": {
+  "median": 2.0,
+  "scale": 46.0
+ },
+ "FIN Flag Count": {
+  "median": 0.0,
+  "scale": 0.10224789381027222
+ },
+ "SYN Flag Count": {
+  "median": 0.0,
+  "scale": 0.2318791151046753
+ },
+ "RST Flag Count": {
+  "median": 0.0,
+  "scale": 0.018191510811448097
+ },
+ "PSH Flag Count": {
+  "median": 0.0,
+  "scale": 1.0
+ },
+ "ACK Flag Count": {
+  "median": 0.0,
+  "scale": 1.0
+ },
+ "URG Flag Count": {
+  "median": 0.0,
+  "scale": 0.3269137740135193
+ },
+ "CWE Flag Count": {
+  "median": 0.0,
+  "scale": 0.0062131984159350395
+ },
+ "ECE Flag Count": {
+  "median": 0.0,
+  "scale": 0.018231231719255447
+ },
+ "Min Packet Length": {
+  "median": 6.0,
+  "scale": 40.0
+ },
+ "Max Packet Length": {
+  "median": 99.0,
+  "scale": 270.0
+ },
+ "Packet Length Mean": {
+  "median": 61.599998474121094,
+  "scale": 98.19999694824219
+ },
+ "Packet Length Std": {
+  "median": 30.672462463378906,
+  "scale": 120.4989595413208
+ },
+ "Packet Length Variance": {
+  "median": 940.7999877929688,
+  "scale": 15047.999804496765
+ },
+ "Down/Up Ratio": {
+  "median": 1.0,
+  "scale": 1.0
+ },
+ "Average Packet Size": {
+  "median": 78.5,
+  "scale": 124.5
+ },
+ "Avg Fwd Segment Size": {
+  "median": 38.0,
+  "scale": 46.16666793823242
+ },
+ "Avg Bwd Segment Size": {
+  "median": 84.0,
+  "scale": 158.0
+ }
+}
