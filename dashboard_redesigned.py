@@ -360,24 +360,50 @@ minutes = st.sidebar.selectbox(
     "Time window", [5, 15, 30, 60, 180], index=1, key="minutes",
     format_func=lambda m: f"Last {m} min",
 )
-iface = st.sidebar.text_input("Network adapter", os.getenv("NETPULSE_IFACE", ""))
-b1, b2 = st.sidebar.columns(2)
-if b1.button("Start monitor"):
-    pid = store.get_status("monitor_pid")
-    running_now = monitor_state()[0] or bool(pid and psutil.pid_exists(int(pid)))
-    if running_now:
-        st.sidebar.info("Monitor is already running.")
-    elif not iface:
-        st.sidebar.error("Enter the adapter description first.")
-    else:
-        start_monitor(iface)
-        st.sidebar.success("Starting... give it a few seconds.")
-if b2.button("Stop monitor"):
-    if stop_monitor():
-        st.sidebar.success("Monitor stopped.")
-    else:
-        st.sidebar.warning("Not started from here. Stop it with Ctrl+C in its terminal.")
-personal = (ROOT / "models" / "isolation_forest_personal.joblib").exists()
+IS_CLOUD = (
+    str(ROOT).replace("\\", "/").startswith("/mount/src/")
+    or os.getenv("NETPULSE_CLOUD") == "1"
+)
+
+if IS_CLOUD:
+    st.sidebar.text_input(
+        "Network adapter",
+        value="Unavailable — Cloud Environment",
+        disabled=True,
+    )
+    st.sidebar.warning(
+        "Live network capture is unavailable on Streamlit Cloud. "
+        "Run NetPulse locally to monitor your laptop's network adapter."
+    )
+else:
+    iface = st.sidebar.text_input(
+        "Network adapter",
+        os.getenv("NETPULSE_IFACE", ""),
+    )
+
+    b1, b2 = st.sidebar.columns(2)
+
+    if b1.button("Start monitor"):
+        pid = store.get_status("monitor_pid")
+        running_now = monitor_state()[0] or bool(
+            pid and psutil.pid_exists(int(pid))
+        )
+
+        if running_now:
+            st.sidebar.info("Monitor is already running.")
+        elif not iface:
+            st.sidebar.error("Enter the adapter description first.")
+        else:
+            start_monitor(iface)
+            st.sidebar.success("Starting... give it a few seconds.")
+
+    if b2.button("Stop monitor"):
+        if stop_monitor():
+            st.sidebar.success("Monitor stopped.")
+        else:
+            st.sidebar.warning(
+                "Not started from here. Stop it with Ctrl+C in its terminal."
+            )personal = (ROOT / "models" / "isolation_forest_personal.joblib").exists()
 st.sidebar.caption(
     "Baseline: " + ("PERSONAL (learned from your own traffic)" if personal
                     else "generic (2017 dataset)")
